@@ -827,7 +827,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "NEUTRAL",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "hints": [
@@ -878,7 +878,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "NEUTRAL",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "hints": [
@@ -976,7 +976,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "HEAT",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1029,7 +1029,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "HEAT",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1129,7 +1129,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "COLD",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1182,7 +1182,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "COLD",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1282,7 +1282,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "SHOCK",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1335,7 +1335,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "SHOCK",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1435,7 +1435,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "WAVE",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1488,7 +1488,7 @@
       "attack": {
         "type": "HEAVY",
         "element": "WAVE",
-        "damageFactor": 1.0,
+        "damageFactor": 1,
         "reverse": false,
         "spFactor": 1,
         "status": 1,
@@ -1850,6 +1850,18 @@
           }
         },
         {
+          "strength": "RUN_ESCAPE",
+          "pull": true,
+          "radius": 100,
+          "fadeRadius": 48,
+          "minRadius": 24,
+          "faceDist": 0,
+          "zHeight": 32,
+          "duration": 1,
+          "align": "BOTTOM",
+          "type": "PUSH_PULL_FORCE"
+        },
+        {
           "time": 1,
           "type": "WAIT"
         },
@@ -2109,7 +2121,7 @@
                 "z": 0
               }
             }
-          ],          
+          ],
           "4": [
             {
               "duration": 0,
@@ -2435,7 +2447,7 @@
               "attack": {
                 "type": "MASSIVE",
                 "element": "WAVE",
-                "damageFactor": 6.0,
+                "damageFactor": 6,
                 "fly": "MASSIVE+",
                 "reverse": false,
                 "guardable": "",
@@ -2499,7 +2511,7 @@
               "attack": {
                 "type": "MASSIVE",
                 "element": "WAVE",
-                "damageFactor": 5.0,
+                "damageFactor": 5,
                 "fly": "MASSIVE+",
                 "reverse": false,
                 "guardable": "",
@@ -3210,7 +3222,7 @@
             "name": "groundIndicatorTiny"
           },
           "offset": {
-            "x": 1.0,
+            "x": 1,
             "y": 3,
             "z": 0
           }
@@ -3938,7 +3950,7 @@
         {
           "type": "SLOW_DOWN",
           "speedFactor": 0,
-          "fadeOut": 1.0,
+          "fadeOut": 1,
           "pause": 5,
           "fadeIn": 0,
           "startWait": 0.2,
@@ -4682,7 +4694,7 @@
       "behaviors": [
         {
           "type": "FOLLOW_TARGET",
-          "steerDegree": 0.30
+          "steerDegree": 0.3
         }
       ],
       "trail": false,
@@ -4728,7 +4740,7 @@
       "behaviors": [
         {
           "type": "FOLLOW_TARGET",
-          "steerDegree": 0.30
+          "steerDegree": 0.3
         }
       ],
       "trail": false,
@@ -4953,7 +4965,7 @@
         },
         {
           "align": "BOTTOM",
-          "centralAngle": 1.0,
+          "centralAngle": 1,
           "angleVary": 0,
           "startDist": 12,
           "startDistAdd": 64,
@@ -5119,7 +5131,7 @@
         },
         {
           "align": "BOTTOM",
-          "centralAngle": 1.0,
+          "centralAngle": 1,
           "angleVary": 0,
           "startDist": 12,
           "startDistAdd": 64,
@@ -5830,7 +5842,7 @@
           "attack": {
             "type": "LIGHT",
             "element": "COLD",
-            "damageFactor": 0.10,
+            "damageFactor": 0.1,
             "reverse": false,
             "status": 0,
             "guardable": "",
@@ -6137,7 +6149,7 @@
           "type": "PLAY_SOUND"
         },
         {
-          "volume": 1.0,
+          "volume": 1,
           "global": false,
           "loop": false,
           "speed": 1.1,
@@ -6927,7 +6939,7 @@
           "shield": {
             "type": "DIRECTIONAL",
             "settings": {
-              "baseFactor": 0.80,
+              "baseFactor": 0.8,
               "strength": "BLOCK_ALL",
               "hitResist": "MASSIVE",
               "stableOverride": "HEAVY",
@@ -7428,7 +7440,7 @@
             "type": "HEAVY",
             "element": "COLD",
             "fly": "LIGHT",
-            "damageFactor": 0.40,
+            "damageFactor": 0.4,
             "reverse": false,
             "status": 1.25,
             "guardable": "",
@@ -7691,7 +7703,7 @@
           "volume": 1.5,
           "global": false,
           "loop": false,
-          "speed": 0.40,
+          "speed": 0.4,
           "fadeDuration": 1,
           "sound": "media/sound/scenes/swoosh-rise-long.ogg",
           "type": "PLAY_SOUND"
@@ -7810,7 +7822,7 @@
           "type": "CLEAR_EFFECTS"
         },
         {
-          "duration": 2.0,
+          "duration": 2,
           "align": "CENTER",
           "target": "PROXY_OWNER",
           "rotateFace": 0,
@@ -8207,7 +8219,7 @@
         {
           "target": "PROXY_OWNER",
           "distance": 480,
-          "duration": 2.0,
+          "duration": 2,
           "ccw": false,
           "rotateTime": 4,
           "rotateTimeEnd": 20,
@@ -9800,7 +9812,7 @@
       "attack": {
         "type": "MEDIUM",
         "element": "HEAT",
-        "damageFactor": 0.30,
+        "damageFactor": 0.3,
         "reverse": false,
         "status": 0.5,
         "guardable": "",
@@ -9841,7 +9853,7 @@
       "attack": {
         "type": "MEDIUM",
         "element": "HEAT",
-        "damageFactor": 0.30,
+        "damageFactor": 0.3,
         "reverse": false,
         "status": 0.5,
         "guardable": "",
@@ -9986,7 +9998,7 @@
         "visualType": "HEAVY",
         "element": "HEAT",
         "fly": "LIGHT",
-        "damageFactor": 0.30,
+        "damageFactor": 0.3,
         "status": 0.5,
         "reverse": false,
         "guardable": "",
@@ -10043,7 +10055,7 @@
         "visualType": "HEAVY",
         "element": "HEAT",
         "fly": "LIGHT",
-        "damageFactor": 0.30,
+        "damageFactor": 0.3,
         "status": 0.5,
         "reverse": false,
         "guardable": "",
@@ -10087,7 +10099,7 @@
             "type": "MEDIUM",
             "visualType": "HEAVY",
             "element": "HEAT",
-            "damageFactor": 0.30,
+            "damageFactor": 0.3,
             "status": 0.5,
             "reverse": false,
             "guardable": "",
@@ -10170,7 +10182,7 @@
             "type": "MEDIUM",
             "visualType": "HEAVY",
             "element": "HEAT",
-            "damageFactor": 0.30,
+            "damageFactor": 0.3,
             "status": 0.5,
             "reverse": false,
             "guardable": "",
@@ -11045,7 +11057,7 @@
             "element": "SHOCK",
             "damageFactor": 1,
             "reverse": false,
-            "status": 1.0,
+            "status": 1,
             "guardable": "",
             "skillBonus": "MELEE_DMG",
             "stunSteps": [
@@ -11178,7 +11190,7 @@
             "visualType": "LIGHT",
             "element": "SHOCK",
             "damageFactor": 0.75,
-            "status": 0.60,
+            "status": 0.6,
             "reverse": false,
             "stunSteps": [
               {
@@ -11252,7 +11264,7 @@
             "type": "MASSIVE",
             "element": "SHOCK",
             "damageFactor": 3.2,
-            "status": 0.70,
+            "status": 0.7,
             "fly": "MASSIVE+",
             "reverse": false,
             "stunSteps": [
@@ -13586,7 +13598,7 @@
           "attack": {
             "type": "HEAVY",
             "element": "SHOCK",
-            "damageFactor": 2.0,
+            "damageFactor": 2,
             "status": 0.65,
             "reverse": false,
             "guardable": "",
@@ -14118,7 +14130,7 @@
           "time": 0.1,
           "cancelOnHit": true,
           "collideCancel": 1,
-          "rotateSpeed": 0.0,
+          "rotateSpeed": 0,
           "orthoDirFactor": 0,
           "ignoreLastHit": false,
           "type": "TACKLE",
@@ -15784,7 +15796,7 @@
           }
         },
         {
-          "time": 0.20,
+          "time": 0.2,
           "type": "WAIT"
         },
         {
@@ -16099,7 +16111,7 @@
               "distance": 72,
               "duration": 0.125,
               "ccw": false,
-              "rotateTime": 4.0,
+              "rotateTime": 4,
               "distAdjustSpeed": 64,
               "zDistance": 12,
               "waitTargetAlign": false,
@@ -18470,7 +18482,7 @@
         {
           "min": 0,
           "max": 0,
-          "maxTime": 0.10,
+          "maxTime": 0.1,
           "forceTime": true,
           "rotateSpeed": 0.5,
           "collideCancel": 1,
@@ -18684,7 +18696,7 @@
           "attack": {
             "type": "HEAVY",
             "element": "SHOCK",
-            "damageFactor": 2.0,
+            "damageFactor": 2,
             "reverse": false,
             "guardable": "",
             "skillBonus": "RANGED_DMG",
@@ -19996,7 +20008,7 @@
           }
         },
         {
-          "time": 0.20,
+          "time": 0.2,
           "type": "WAIT"
         },
         {
@@ -20911,7 +20923,7 @@
       "attack": {
         "type": "LIGHT",
         "element": "HEAT",
-        "damageFactor": 0.10,
+        "damageFactor": 0.1,
         "reverse": false,
         "spFactor": 0,
         "status": 1.1,
@@ -21124,7 +21136,7 @@
         "type": "NONE",
         "element": "HEAT",
         "visualType": "LIGHT",
-        "damageFactor": 0.10,
+        "damageFactor": 0.1,
         "reverse": false,
         "spFactor": 0,
         "status": 0,
@@ -21342,7 +21354,7 @@
           "time": 0.1,
           "cancelOnHit": true,
           "collideCancel": 1,
-          "rotateSpeed": 0.0,
+          "rotateSpeed": 0,
           "orthoDirFactor": 0,
           "ignoreLastHit": false,
           "type": "TACKLE",
@@ -22124,7 +22136,7 @@
           "time": 0.1,
           "cancelOnHit": true,
           "collideCancel": 1,
-          "rotateSpeed": 0.0,
+          "rotateSpeed": 0,
           "orthoDirFactor": 0,
           "ignoreLastHit": false,
           "type": "TACKLE",
@@ -24821,7 +24833,7 @@
             "visualType": "HEAVY",
             "element": "HEAT",
             "fly": "LIGHT",
-            "damageFactor": 0.30,
+            "damageFactor": 0.3,
             "status": 0,
             "reverse": true,
             "spFactor": 0,
@@ -25292,7 +25304,7 @@
             "visualType": "HEAVY",
             "element": "HEAT",
             "fly": "LIGHT",
-            "damageFactor": 0.30,
+            "damageFactor": 0.3,
             "status": 0,
             "reverse": true,
             "spFactor": 0,
@@ -25981,7 +25993,7 @@
           "attack": {
             "type": "MEDIUM",
             "element": "HEAT",
-            "damageFactor": 0.50,
+            "damageFactor": 0.5,
             "reverse": false,
             "guardable": "",
             "skillBonus": "",
@@ -26120,7 +26132,7 @@
             "type": "MEDIUM",
             "element": "HEAT",
             "fly": "LIGHT",
-            "damageFactor": 0.230,
+            "damageFactor": 0.23,
             "reverse": false,
             "guardable": "",
             "skillBonus": "RANGED_DMG",
@@ -26585,7 +26597,7 @@
                 "type": "MEDIUM",
                 "element": "HEAT",
                 "fly": "LIGHT",
-                "damageFactor": 0.230,
+                "damageFactor": 0.23,
                 "reverse": false,
                 "guardable": "",
                 "skillBonus": "RANGED_DMG",
@@ -26771,7 +26783,7 @@
           }
         },
         {
-          "time": 0.10,
+          "time": 0.1,
           "type": "WAIT"
         },
         {
@@ -27001,7 +27013,7 @@
           "anim": "default"
         },
         {
-          "time": 0.20,
+          "time": 0.2,
           "type": "WAIT"
         },
         {
@@ -27045,7 +27057,7 @@
           }
         },
         {
-          "time": 0.30,
+          "time": 0.3,
           "type": "WAIT"
         },
         {
@@ -27174,7 +27186,7 @@
         },
         {
           "type": "WAIT",
-          "time": 0.30
+          "time": 0.3
         },
         {
           "withElse": false,
@@ -30044,7 +30056,7 @@
           "type": "WAIT"
         },
         {
-          "value": 0.10,
+          "value": 0.1,
           "target": "PROXY_OWNER",
           "hideNumbers": false,
           "type": "REGEN_HP"
@@ -30112,7 +30124,7 @@
           "attack": {
             "type": "LIGHT",
             "element": "WAVE",
-            "damageFactor": 0.30,
+            "damageFactor": 0.3,
             "reverse": false,
             "status": 0,
             "guardable": "",
@@ -32245,7 +32257,7 @@
                 "type": "HEAVY",
                 "element": "HEAT",
                 "fly": "MEDIUM",
-                "damageFactor": 5.0,
+                "damageFactor": 5,
                 "reverse": true,
                 "status": 0,
                 "hints": [
@@ -32284,7 +32296,7 @@
                 "type": "HEAVY",
                 "element": "HEAT",
                 "fly": "MEDIUM",
-                "damageFactor": 5.0,
+                "damageFactor": 5,
                 "reverse": true,
                 "status": 0,
                 "hints": [
@@ -37899,7 +37911,7 @@
             "type": "NONE",
             "visualType": "LIGHT",
             "element": "NEUTRAL",
-            "damageFactor": 0.10,
+            "damageFactor": 0.1,
             "reverse": false,
             "guardable": "",
             "skillBonus": "RANGED_DMG",
@@ -38835,7 +38847,7 @@
         },
         {
           "minTime": 0,
-          "maxTime": 1.0,
+          "maxTime": 1,
           "type": "WAIT_RANDOM"
         },
         {
@@ -38942,7 +38954,7 @@
         "damageFactor": 0.72,
         "reverse": false,
         "spFactor": 0,
-        "status": 0.50,
+        "status": 0.5,
         "guardable": "",
         "skillBonus": "RANGED_DMG",
         "limiter": "",
@@ -39134,7 +39146,7 @@
           "type": "SET_Z_VEL"
         },
         {
-          "value": 1.0,
+          "value": 1,
           "type": "SET_Z_GRAVITY_FACTOR"
         },
         {
@@ -39615,7 +39627,7 @@
           "type": "SET_SPEED"
         },
         {
-          "time": 0.10,
+          "time": 0.1,
           "type": "WAIT"
         },
         {
@@ -39778,7 +39790,7 @@
           "attack": {
             "type": "MASSIVE",
             "element": "WAVE",
-            "damageFactor": 5.0,
+            "damageFactor": 5,
             "fly": "MASSIVE+",
             "reverse": false,
             "status": 0.8,
@@ -39881,7 +39893,7 @@
           "attack": {
             "type": "MEDIUM",
             "element": "WAVE",
-            "damageFactor": 1.30,
+            "damageFactor": 1.3,
             "reverse": false,
             "stunSteps": [
               {
@@ -40219,7 +40231,7 @@
           "condition": "entity.ownerAttrib.stormChaserActivate"
         },
         {
-          "time": 0.40,
+          "time": 0.4,
           "type": "WAIT"
         },
         {
@@ -41189,7 +41201,7 @@
         },
         {
           "type": "SET_RELATIVE_SPEED",
-          "value": 0.90
+          "value": 0.9
         },
         {
           "time": 0.2,
@@ -42356,7 +42368,7 @@
           "attack": {
             "type": "HEAVY",
             "element": "WAVE",
-            "damageFactor": 2.0,
+            "damageFactor": 2,
             "reverse": false,
             "spFactor": 0,
             "guardable": "",
@@ -42467,7 +42479,7 @@
         "damageFactor": 0.12,
         "reverse": false,
         "spFactor": 0,
-        "status": 2.0,
+        "status": 2,
         "stunSteps": [],
         "guardable": "",
         "skillBonus": "RANGED_DMG",
@@ -42514,7 +42526,7 @@
         "damageFactor": 0.17,
         "reverse": false,
         "spFactor": 0,
-        "status": 1.0,
+        "status": 1,
         "stunSteps": [],
         "guardable": "",
         "skillBonus": "RANGED_DMG",
@@ -42561,7 +42573,7 @@
         "damageFactor": 0.17,
         "reverse": false,
         "spFactor": 0,
-        "status": 1.0,
+        "status": 1,
         "stunSteps": [],
         "guardable": "",
         "skillBonus": "RANGED_DMG",
@@ -42608,7 +42620,7 @@
         "damageFactor": 0.17,
         "reverse": false,
         "spFactor": 0,
-        "status": 1.0,
+        "status": 1,
         "stunSteps": [],
         "guardable": "",
         "skillBonus": "RANGED_DMG",
@@ -43171,7 +43183,7 @@
         },
         {
           "target": "TARGET",
-          "timeScale": 0.60,
+          "timeScale": 0.6,
           "logicTimeScale": 1,
           "moveXYScale": 1,
           "type": "ADD_TEMP_INFLUENCE"
@@ -44603,7 +44615,7 @@
           "value": 1
         },
         {
-          "time": 1.0,
+          "time": 1,
           "type": "WAIT"
         },
         {
@@ -45322,7 +45334,7 @@
             "visualType": "HEAVY",
             "fly": "HEAVY",
             "element": "NEUTRAL",
-            "damageFactor": 0.40,
+            "damageFactor": 0.4,
             "reverse": false,
             "spFactor": 0,
             "stunSteps": [],
@@ -46374,7 +46386,7 @@
           "transition": "EASE_IN_OUT",
           "wait": false,
           "waitSkip": 0,
-          "zoom": 1.0,
+          "zoom": 1,
           "target": "SELF",
           "focusType": "SELF",
           "type": "FOCUS_CAMERA"
@@ -47834,7 +47846,7 @@
       "light": "M",
       "speed": 400,
       "maxBounce": 0,
-      "timer": 2.0,
+      "timer": 2,
       "trail": false,
       "multiHit": false,
       "noLightGlow": false,
@@ -47842,7 +47854,7 @@
       "attack": {
         "type": "MEDIUM",
         "element": "HEAT",
-        "damageFactor": 0.50,
+        "damageFactor": 0.5,
         "reverse": false,
         "status": 0.85,
         "guardable": "",
@@ -47891,7 +47903,7 @@
       "light": "M",
       "speed": 400,
       "maxBounce": 0,
-      "timer": 2.0,
+      "timer": 2,
       "trail": false,
       "multiHit": false,
       "noLightGlow": true,
@@ -47899,7 +47911,7 @@
       "attack": {
         "type": "MEDIUM",
         "element": "HEAT",
-        "damageFactor": 0.70,
+        "damageFactor": 0.7,
         "reverse": false,
         "status": 0.85,
         "guardable": "",
@@ -47909,7 +47921,7 @@
       "timeBoni": null,
       "behaviors": [
         {
-          "steerDegree": 0.20,
+          "steerDegree": 0.2,
           "adjustTime": 0.6,
           "type": "FOLLOW_TARGET"
         },
@@ -48486,7 +48498,7 @@
           }
         },
         {
-          "time": 1.0,
+          "time": 1,
           "type": "WAIT"
         },
         {
@@ -49316,7 +49328,7 @@
             "type": "HEAVY",
             "visualType": "MEDIUM",
             "element": "COLD",
-            "damageFactor": 1.0,
+            "damageFactor": 1,
             "fly": "LIGHT",
             "reverse": false,
             "status": 0.75,
@@ -49385,7 +49397,7 @@
             "type": "HEAVY",
             "visualType": "MEDIUM",
             "element": "COLD",
-            "damageFactor": 1.0,
+            "damageFactor": 1,
             "fly": "LIGHT",
             "reverse": false,
             "status": 0.75,
@@ -49962,7 +49974,7 @@
           "attack": {
             "type": "HEAVY",
             "element": "COLD",
-            "damageFactor": 3.0,
+            "damageFactor": 3,
             "fly": "MASSIVE",
             "reverse": false,
             "guardable": "",
@@ -50111,7 +50123,7 @@
           "type": "SET_SPEED"
         },
         {
-          "value": 0.20,
+          "value": 0.2,
           "type": "SET_ACCEL_SPEED"
         },
         {
@@ -50329,7 +50341,7 @@
           "type": "SET_SPEED"
         },
         {
-          "value": 0.20,
+          "value": 0.2,
           "type": "SET_ACCEL_SPEED"
         },
         {
@@ -51494,7 +51506,7 @@
             "type": "HEAVY",
             "visualType": "MASSIVE",
             "element": "HEAT",
-            "damageFactor": 0.60,
+            "damageFactor": 0.6,
             "fly": "MASSIVE+",
             "reverse": false,
             "spFactor": 0,
@@ -52219,7 +52231,7 @@
             "type": "HEAVY",
             "visualType": "MASSIVE",
             "element": "HEAT",
-            "damageFactor": 0.60,
+            "damageFactor": 0.6,
             "fly": "MASSIVE+",
             "reverse": false,
             "spFactor": 0,
@@ -52536,7 +52548,7 @@
       },
       "behaviors": [
         {
-          "steerDegree": 0.20,
+          "steerDegree": 0.2,
           "adjustTime": 0.6,
           "type": "FOLLOW_TARGET"
         }
@@ -52602,7 +52614,7 @@
       },
       "behaviors": [
         {
-          "steerDegree": 0.20,
+          "steerDegree": 0.2,
           "adjustTime": 0.6,
           "type": "FOLLOW_TARGET"
         }
@@ -52644,7 +52656,7 @@
             "visualType": "HEAVY",
             "fly": "LIGHT",
             "element": "HEAT",
-            "damageFactor": 0.40,
+            "damageFactor": 0.4,
             "status": 0,
             "reverse": false,
             "guardable": "",
@@ -53091,7 +53103,7 @@
           }
         },
         {
-          "duration": 3.0,
+          "duration": 3,
           "align": "BOTTOM",
           "rotateFace": 0,
           "flipLeftFace": false,
@@ -53118,7 +53130,7 @@
           "fadeRadius": 40,
           "minRadius": 16,
           "zHeight": 32,
-          "duration": 3.0,
+          "duration": 3,
           "align": "BOTTOM",
           "type": "PUSH_PULL_FORCE"
         },
@@ -53143,7 +53155,7 @@
           ]
         },
         {
-          "volume": 0.40,
+          "volume": 0.4,
           "global": false,
           "loop": false,
           "speed": 0.7,
@@ -53195,7 +53207,7 @@
           "type": "COMBAT_IF",
           "conditions": [
             {
-              "max": 0.50,
+              "max": 0.5,
               "negated": false,
               "type": "RANDOM"
             }
@@ -53975,7 +53987,7 @@
           "type": "WAIT"
         },
         {
-          "time": 1.0,
+          "time": 1,
           "removeEntityStatic": false,
           "type": "CLEAR_SLOW_MOTION"
         },
@@ -54261,7 +54273,7 @@
           }
         },
         {
-          "factor": 0.70,
+          "factor": 0.7,
           "time": 0.1,
           "type": "ADD_SLOW_MOTION"
         },
@@ -54394,7 +54406,7 @@
           "transition": "EASE_IN_OUT",
           "wait": false,
           "waitSkip": 0,
-          "zoom": 1.0,
+          "zoom": 1,
           "target": "SELF",
           "focusType": "SELF",
           "type": "FOCUS_CAMERA"
@@ -54593,7 +54605,7 @@
           "type": "WAIT"
         },
         {
-          "time": 1.0,
+          "time": 1,
           "removeEntityStatic": false,
           "type": "CLEAR_SLOW_MOTION"
         },
@@ -55178,7 +55190,7 @@
                     "reverse": true,
                     "hitInvincible": false,
                     "stunSteps": [],
-                    "status": 0.60,
+                    "status": 0.6,
                     "guardable": "",
                     "skillBonus": "MELEE_DMG",
                     "limiter": "",
@@ -55219,7 +55231,7 @@
                   "attack": {
                     "type": "MASSIVE",
                     "element": "HEAT",
-                    "damageFactor": 3.0,
+                    "damageFactor": 3,
                     "fly": "MASSIVE",
                     "reverse": false,
                     "hitInvincible": false,
@@ -55309,7 +55321,7 @@
                     "reverse": true,
                     "hitInvincible": false,
                     "stunSteps": [],
-                    "status": 0.60,
+                    "status": 0.6,
                     "guardable": "",
                     "skillBonus": "MELEE_DMG",
                     "limiter": "",
@@ -55423,7 +55435,7 @@
         },
         {
           "type": "WAIT",
-          "time": 1.0
+          "time": 1
         },
         {
           "particleType": "COAL_SPARKS",
@@ -55694,7 +55706,7 @@
         {
           "type": "SLOW_DOWN",
           "speedFactor": 0,
-          "fadeOut": 1.0,
+          "fadeOut": 1,
           "pause": 5,
           "fadeIn": 0,
           "startWait": 0.2,
@@ -55786,7 +55798,7 @@
             "visualType": "HEAVY",
             "fly": "LIGHT",
             "element": "WAVE",
-            "damageFactor": 1.0,
+            "damageFactor": 1,
             "reverse": false,
             "status": 0,
             "guardable": "",
@@ -56769,7 +56781,7 @@
         {
           "type": "SLOW_DOWN",
           "speedFactor": 0,
-          "fadeOut": 1.0,
+          "fadeOut": 1,
           "pause": 5,
           "fadeIn": 0,
           "startWait": 0.2,
@@ -56876,7 +56888,7 @@
                 "type": "MASSIVE",
                 "visualType": "LIGHT",
                 "element": "WAVE",
-                "damageFactor": 1.0,
+                "damageFactor": 1,
                 "status": 0,
                 "fly": "LIGHT",
                 "reverse": false,
@@ -56924,7 +56936,7 @@
                 "type": "MASSIVE",
                 "visualType": "LIGHT",
                 "element": "WAVE",
-                "damageFactor": 1.50,
+                "damageFactor": 1.5,
                 "status": 0,
                 "fly": "LIGHT",
                 "reverse": false,
@@ -56972,7 +56984,7 @@
                 "type": "MASSIVE",
                 "visualType": "LIGHT",
                 "element": "WAVE",
-                "damageFactor": 2.0,
+                "damageFactor": 2,
                 "status": 0,
                 "fly": "LIGHT",
                 "reverse": false,
@@ -57201,7 +57213,7 @@
                   "type": "HEAVY",
                   "element": "HEAT",
                   "visualType": "MEDIUM",
-                  "damageFactor": 1.20,
+                  "damageFactor": 1.2,
                   "reverse": false,
                   "fly": "HEAVY",
                   "guardable": "",
@@ -57286,7 +57298,7 @@
                 "type": "MOVE_TO_DIR"
               },
               {
-                "baseStrength": 1.0,
+                "baseStrength": 1,
                 "type": "SPAWN_ASSAULT"
               },
               {
@@ -57325,7 +57337,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57365,7 +57377,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57405,7 +57417,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57445,7 +57457,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57515,7 +57527,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57555,7 +57567,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57595,7 +57607,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57635,7 +57647,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57705,7 +57717,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57745,7 +57757,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57785,7 +57797,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57825,7 +57837,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57895,7 +57907,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57935,7 +57947,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -57975,7 +57987,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58015,7 +58027,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58085,7 +58097,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58125,7 +58137,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58165,7 +58177,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58205,7 +58217,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58363,7 +58375,7 @@
                   "type": "HEAVY",
                   "element": "HEAT",
                   "visualType": "MEDIUM",
-                  "damageFactor": 1.20,
+                  "damageFactor": 1.2,
                   "reverse": false,
                   "fly": "HEAVY",
                   "guardable": "",
@@ -58448,7 +58460,7 @@
                 "type": "MOVE_TO_DIR"
               },
               {
-                "baseStrength": 1.0,
+                "baseStrength": 1,
                 "type": "SPAWN_ASSAULT"
               },
               {
@@ -58487,7 +58499,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58527,7 +58539,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58567,7 +58579,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58607,7 +58619,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58677,7 +58689,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58717,7 +58729,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58757,7 +58769,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58797,7 +58809,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58867,7 +58879,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58907,7 +58919,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58947,7 +58959,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -58987,7 +58999,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59057,7 +59069,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59097,7 +59109,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59137,7 +59149,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59177,7 +59189,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59247,7 +59259,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59287,7 +59299,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59327,7 +59339,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59367,7 +59379,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59650,7 +59662,7 @@
                 "type": "MOVE_TO_DIR"
               },
               {
-                "baseStrength": 1.0,
+                "baseStrength": 1,
                 "type": "SPAWN_ASSAULT"
               },
               {
@@ -59689,7 +59701,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59729,7 +59741,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59769,7 +59781,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59809,7 +59821,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59879,7 +59891,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59919,7 +59931,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59959,7 +59971,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -59999,7 +60011,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60069,7 +60081,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60109,7 +60121,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60149,7 +60161,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60189,7 +60201,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60259,7 +60271,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60299,7 +60311,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60339,7 +60351,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60379,7 +60391,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60449,7 +60461,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60489,7 +60501,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60529,7 +60541,7 @@
                     "radius": 28,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -60569,7 +60581,7 @@
                     "radius": 36,
                     "yScale": 0,
                     "zHeight": 0,
-                    "centralAngle": 0.60,
+                    "centralAngle": 0.6,
                     "duration": 0.1,
                     "expandRadius": 0,
                     "alwaysFull": true,
@@ -66128,7 +66140,7 @@
           {
             "name": "shineShield",
             "actionDetached": false,
-            "perfectGuardTime": 1.0,
+            "perfectGuardTime": 1,
             "shield": {
               "type": "DIRECTIONAL",
               "settings": {
@@ -66136,7 +66148,7 @@
                 "hitResist": "MASSIVE",
                 "stableOverride": "MASSIVE",
                 "strength": "BLOCK_ALL",
-                "duration": 1.0,
+                "duration": 1,
                 "range": 1,
                 "back": false
               }
@@ -66341,7 +66353,7 @@
           {
             "name": "shineShield",
             "actionDetached": false,
-            "perfectGuardTime": 1.0,
+            "perfectGuardTime": 1,
             "shield": {
               "type": "DIRECTIONAL",
               "settings": {
@@ -66462,7 +66474,7 @@
             "type": "SET_HIT_STABLE"
           },
           {
-            "time": 0.10,
+            "time": 0.1,
             "type": "WAIT"
           },
           {
@@ -66505,7 +66517,7 @@
             "anim": "sweepRevEndFast"
           },
           {
-            "duration": 1.0,
+            "duration": 1,
             "align": "CENTER",
             "rotateFace": 0,
             "flipLeftFace": false,
@@ -66625,7 +66637,7 @@
           {
             "name": "shineShield",
             "actionDetached": false,
-            "perfectGuardTime": 1.0,
+            "perfectGuardTime": 1,
             "shield": {
               "type": "DIRECTIONAL",
               "settings": {
@@ -66918,7 +66930,7 @@
             "attack": {
               "type": "MASSIVE",
               "element": "NEUTRAL",
-              "damageFactor": 3.0,
+              "damageFactor": 3,
               "fly": "MASSIVE++",
               "status": 0,
               "reverse": false,
@@ -67693,7 +67705,7 @@
                 "attack": {
                   "type": "HEAVY",
                   "element": "HEAT",
-                  "damageFactor": 2.0,
+                  "damageFactor": 2,
                   "fly": "MASSIVE",
                   "reverse": false,
                   "spFactor": 0,
@@ -67781,7 +67793,7 @@
                 "attack": {
                   "type": "HEAVY",
                   "element": "HEAT",
-                  "damageFactor": 1.0,
+                  "damageFactor": 1,
                   "fly": "MASSIVE",
                   "reverse": false,
                   "spFactor": 0,
@@ -67843,7 +67855,7 @@
           {
             "type": "SET_PLAYER_ACTION_BLOCK",
             "blockData": {
-              "dash": 0.30,
+              "dash": 0.3,
               "action": -1,
               "move": -1,
               "reaim": -1
@@ -69047,7 +69059,7 @@
             "type": "MOVE_FORWARD"
           },
           {
-            "time": 0.40,
+            "time": 0.4,
             "type": "WAIT"
           },
           {
@@ -69140,7 +69152,7 @@
                   "type": "MASSIVE",
                   "fly": "HEAVY",
                   "element": "HEAT",
-                  "damageFactor": 5.0,
+                  "damageFactor": 5,
                   "status": 0.3,
                   "reverse": false,
                   "guardable": "",
@@ -69539,7 +69551,7 @@
             ]
           },
           {
-            "time": 0.20,
+            "time": 0.2,
             "type": "WAIT"
           },
           {
@@ -69633,7 +69645,7 @@
                 "attack": {
                   "type": "MASSIVE",
                   "element": "HEAT",
-                  "damageFactor": 5.0,
+                  "damageFactor": 5,
                   "status": 0.2,
                   "fly": "MASSIVE+",
                   "reverse": false,
@@ -69715,7 +69727,7 @@
                 "attack": {
                   "type": "MASSIVE",
                   "element": "HEAT",
-                  "damageFactor": 4.0,
+                  "damageFactor": 4,
                   "status": 0.2,
                   "fly": "MASSIVE+",
                   "reverse": false,
@@ -69919,7 +69931,7 @@
                 "type": "SET_Z_VEL"
               },
               {
-                "value": 2.0,
+                "value": 2,
                 "type": "SET_Z_GRAVITY_FACTOR"
               },
               {
@@ -69928,7 +69940,7 @@
               {
                 "zoomType": "MEDIUM",
                 "align": "CENTER",
-                "fadeIn": 1.0,
+                "fadeIn": 1,
                 "duration": -1,
                 "fadeOut": 0.5,
                 "name": "blur",
@@ -70345,7 +70357,7 @@
                 ]
               },
               {
-                "time": 1.0,
+                "time": 1,
                 "type": "WAIT"
               },
               {
@@ -70804,7 +70816,7 @@
             ]
           },
           {
-            "time": 2.0,
+            "time": 2,
             "type": "WAIT"
           },
           {
@@ -71435,7 +71447,7 @@
             "attack": {
               "type": "HEAVY",
               "element": "HEAT",
-              "damageFactor": 2.0,
+              "damageFactor": 2,
               "fly": "HEAVY",
               "reverse": false,
               "spFactor": 0,
@@ -72902,7 +72914,7 @@
             "condition": "entity.attrib.shadowflameActive",
             "thenStep": [
               {
-                "duration": 0.40,
+                "duration": 0.4,
                 "align": "CENTER",
                 "rotateFace": 8,
                 "flipLeftFace": false,
@@ -72985,7 +72997,7 @@
             ],
             "elseStep": [
               {
-                "duration": 0.40,
+                "duration": 0.4,
                 "align": "CENTER",
                 "rotateFace": 8,
                 "flipLeftFace": false,
@@ -73249,7 +73261,7 @@
             "condition": "entity.attrib.shadowflameActive",
             "thenStep": [
               {
-                "duration": 0.40,
+                "duration": 0.4,
                 "align": "CENTER",
                 "rotateFace": 8,
                 "flipLeftFace": false,
@@ -73332,7 +73344,7 @@
             ],
             "elseStep": [
               {
-                "duration": 0.40,
+                "duration": 0.4,
                 "align": "CENTER",
                 "rotateFace": 8,
                 "flipLeftFace": false,
@@ -73688,7 +73700,7 @@
                 "radius": 28,
                 "yScale": 0,
                 "zHeight": 0,
-                "centralAngle": 0.60,
+                "centralAngle": 0.6,
                 "duration": 0.1,
                 "expandRadius": 0,
                 "alwaysFull": true,
@@ -73761,7 +73773,7 @@
                 "radius": 28,
                 "yScale": 0,
                 "zHeight": 0,
-                "centralAngle": 0.60,
+                "centralAngle": 0.6,
                 "duration": 0.1,
                 "expandRadius": 0,
                 "alwaysFull": true,
@@ -73834,7 +73846,7 @@
                 "radius": 28,
                 "yScale": 0,
                 "zHeight": 0,
-                "centralAngle": 0.60,
+                "centralAngle": 0.6,
                 "duration": 0.1,
                 "expandRadius": 0,
                 "alwaysFull": true,
@@ -73910,7 +73922,7 @@
                 "radius": 36,
                 "yScale": 0,
                 "zHeight": 0,
-                "centralAngle": 0.60,
+                "centralAngle": 0.6,
                 "duration": 0.1,
                 "expandRadius": 0,
                 "alwaysFull": true,
@@ -74180,7 +74192,7 @@
           {
             "align": "BOTTOM",
             "centralAngle": 1,
-            "startAngle": 0.30,
+            "startAngle": 0.3,
             "angleVary": 0,
             "startDist": 14,
             "startDistCollide": "CLOSER",
@@ -74264,7 +74276,7 @@
           {
             "align": "BOTTOM",
             "centralAngle": 1,
-            "startAngle": 0.30,
+            "startAngle": 0.3,
             "angleVary": 0,
             "startDist": 14,
             "startDistCollide": "CLOSER",
@@ -74586,7 +74598,7 @@
                   "type": "MEDIUM",
                   "element": "HEAT",
                   "fly": "LIGHT",
-                  "damageFactor": 0.230,
+                  "damageFactor": 0.23,
                   "reverse": false,
                   "guardable": "",
                   "skillBonus": "MELEE_DMG",
@@ -75803,7 +75815,7 @@
                   "type": "MASSIVE",
                   "visualType": "MASSIVE",
                   "element": "HEAT",
-                  "damageFactor": 1.0,
+                  "damageFactor": 1,
                   "fly": "MEDIUM",
                   "status": 0.35,
                   "reverse": true,
@@ -76006,7 +76018,7 @@
                   "type": "MASSIVE",
                   "visualType": "MASSIVE",
                   "element": "HEAT",
-                  "damageFactor": 1.0,
+                  "damageFactor": 1,
                   "fly": "LIGHT",
                   "status": 0.35,
                   "reverse": true,
@@ -77832,7 +77844,7 @@
               "type": "HEAVY",
               "fly": "MASSIVE",
               "element": "COLD",
-              "damageFactor": 1.10,
+              "damageFactor": 1.1,
               "spFactor": 0,
               "status": 1.4,
               "reverse": false,
@@ -79292,7 +79304,7 @@
             }
           },
           {
-            "time": 1.0,
+            "time": 1,
             "type": "WAIT"
           },
           {
@@ -79455,7 +79467,7 @@
             "anim": "dashRev"
           },
           {
-            "duration": 0.40,
+            "duration": 0.4,
             "align": "CENTER",
             "rotateFace": 0,
             "flipLeftFace": false,
@@ -79475,7 +79487,7 @@
             }
           },
           {
-            "time": 0.40,
+            "time": 0.4,
             "type": "WAIT"
           },
           {
@@ -83504,7 +83516,7 @@
             "attack": {
               "type": "MASSIVE",
               "element": "SHOCK",
-              "damageFactor": 3.0,
+              "damageFactor": 3,
               "fly": "MASSIVE+",
               "reverse": false,
               "stunSteps": [],
@@ -85172,7 +85184,7 @@
             "attack": {
               "type": "HEAVY",
               "element": "SHOCK",
-              "damageFactor": 2.0,
+              "damageFactor": 2,
               "spFactor": 0,
               "status": 0.5,
               "guardable": "",
@@ -85589,7 +85601,7 @@
             "attack": {
               "type": "HEAVY",
               "element": "SHOCK",
-              "damageFactor": 2.0,
+              "damageFactor": 2,
               "spFactor": 0.5,
               "status": 0,
               "guardable": "",
@@ -86075,7 +86087,7 @@
             "attack": {
               "type": "HEAVY",
               "element": "SHOCK",
-              "damageFactor": 2.0,
+              "damageFactor": 2,
               "spFactor": 0,
               "status": 0.5,
               "guardable": "",
@@ -86771,7 +86783,7 @@
               },
               {
                 "time": 0.5,
-                "rotateSpeed": 2.0,
+                "rotateSpeed": 2,
                 "stopBeforeEdge": false,
                 "allowStop": false,
                 "type": "PLAYER_MOVE_TO_DIR"
@@ -86840,7 +86852,7 @@
             "thenStep": [
               {
                 "time": 2.5,
-                "rotateSpeed": 2.0,
+                "rotateSpeed": 2,
                 "stopBeforeEdge": false,
                 "allowStop": false,
                 "type": "PLAYER_MOVE_TO_DIR"
@@ -89471,7 +89483,7 @@
             "type": "SET_FACE_TO_DIR"
           },
           {
-            "value": 0.40,
+            "value": 0.4,
             "type": "SET_INVINCIBLE"
           },
           {
@@ -89508,7 +89520,7 @@
             }
           },
           {
-            "time": 0.40,
+            "time": 0.4,
             "collideCancel": 1,
             "stopBeforeEdge": false,
             "type": "MOVE_FORWARD"
@@ -89904,7 +89916,7 @@
               "fly": "MEDIUM",
               "element": "WAVE",
               "damageFactor": 0.7,
-              "status": 0.70,
+              "status": 0.7,
               "reverse": false,
               "spFactor": 0,
               "guardable": "",
@@ -89948,7 +89960,7 @@
             "type": "SET_ACCEL_SPEED"
           },
           {
-            "value": 0.40,
+            "value": 0.4,
             "type": "SET_INVINCIBLE"
           },
           {
@@ -90652,7 +90664,7 @@
             "attack": {
               "type": "MASSIVE",
               "element": "WAVE",
-              "damageFactor": 3.0,
+              "damageFactor": 3,
               "fly": "LIGHT",
               "reverse": false,
               "spFactor": 0,
@@ -90922,7 +90934,7 @@
                   "type": "MASSIVE",
                   "visualType": "HEAVY",
                   "element": "WAVE",
-                  "damageFactor": 0.90,
+                  "damageFactor": 0.9,
                   "reverse": false,
                   "spFactor": 0,
                   "stunSteps": [
@@ -90944,7 +90956,7 @@
                 }
               },
               {
-                "time": 1.0,
+                "time": 1,
                 "removeEntityStatic": false,
                 "type": "CLEAR_SLOW_MOTION"
               },
@@ -91141,7 +91153,7 @@
             "type": "PLAY_SOUND"
           },
           {
-            "volume": 2.0,
+            "volume": 2,
             "global": false,
             "loop": false,
             "speed": 1.2,
