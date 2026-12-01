@@ -29,8 +29,8 @@ sc.COMBAT_CONDITION.QT_TEST = ig.Class.extend({
     }),
     init(a) {},
     check(entity) {
-        elemFactor = entity.getTarget().params.baseParams.elemFactor
-        weakestElem = [elemFactor[0]]
+        let elemFactor = entity.getTarget().params.baseParams.elemFactor
+        let weakestElem = [elemFactor[0]]
         //assuming I did this right, and knowing myself, I probably didn't, the array should contain all the weakest elements. so kulero dark knights would have all elements in the array, while goats would have heat and shock, and shocats would have only wave.
         for (let i=1; i < elemFactor.length; i++) {
             if (elemFactor[i] == weakestElem[0]) 
