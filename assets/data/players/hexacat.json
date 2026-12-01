@@ -1862,8 +1862,19 @@
           "type": "PUSH_PULL_FORCE"
         },
         {
-          "time": 1,
-          "type": "WAIT"
+          "withElse": false,
+          "type": "COMBAT_IF",
+          "conditions": [
+            {
+              "type": "QT_TEST"
+            }
+          ],
+          "thenStep": [
+            {
+              "time": 1,
+              "type": "WAIT"
+            }
+          ]
         },
         {
           "0": [
