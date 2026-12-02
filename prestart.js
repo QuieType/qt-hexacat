@@ -44,7 +44,7 @@ ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
         //this is a little (very) kludgy but worth it
         //I hate dealing with array indices
         let elemFactors = {
-            NEUTRAL: 1,
+            NEUTRAL: 1.0001, //slightly higher, so that if there are no elemental weaknesses, neutral will win. Just to be slightly less chaotic, and also to make this spell worse against elementally strong enemies, which is intended.
             HEAT: entity.getTarget().params.baseParams.elemFactor[0],
             COLD: entity.getTarget().params.baseParams.elemFactor[1],
             SHOCK: entity.getTarget().params.baseParams.elemFactor[2],
