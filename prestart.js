@@ -40,11 +40,12 @@ ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
         return ["neutral", "heat", "cold", "shock", "wave"];
     },
     getNext(entity) {
-        let elementNames = ["HEAT","COLD","SHOCK","WAVE"]
+        let elementNames = ["NEUTRAL","HEAT","COLD","SHOCK","WAVE"]
         //this is a little (very) kludgy but worth it
         //I hate dealing with array indices
         //and the numbers are inconsistent with other places
         let elemFactors = {
+            NEUTRAL: 1,
             HEAT: entity.getTarget().params.baseParams.elemFactor[0],
             COLD: entity.getTarget().params.baseParams.elemFactor[1],
             SHOCK: entity.getTarget().params.baseParams.elemFactor[2],
@@ -64,7 +65,7 @@ ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
         });
         let chosenElement = weakestElems[Math.floor(Math.random() * weakestElems.length)]; //ty stackoverflow!
         if (sc.combat.getElementMode(entity.getCombatantRoot()) !== sc.ELEMENT.NEUTRAL) {
-            chosenElement = elementNames[sc.combat.getElementMode(entity.getCombatantRoot()) - 1]
+            chosenElement = elementNames[sc.combat.getElementMode(entity.getCombatantRoot())]
         }
         switch (chosenElement) {
             case "NEUTRAL" || sc.ELEMENT.NEUTRAL:
