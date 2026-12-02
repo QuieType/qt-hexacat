@@ -1895,7 +1895,7 @@
               "attack": {
                 "type": "MASSIVE",
                 "element": "HEAT",
-                "damageFactor": 5,
+                "damageFactor": 1,
                 "fly": "MASSIVE+",
                 "reverse": false,
                 "stunSteps": [
@@ -1960,7 +1960,7 @@
               "attack": {
                 "type": "HEAVY",
                 "element": "COLD",
-                "damageFactor": 4,
+                "damageFactor": 1,
                 "fly": "LIGHT",
                 "reverse": false,
                 "status": 0.75,
@@ -2024,7 +2024,7 @@
               "attack": {
                 "type": "HEAVY",
                 "element": "SHOCK",
-                "damageFactor": 5,
+                "damageFactor": 1,
                 "reverse": false,
                 "status": 0.75,
                 "hints": [
@@ -2081,7 +2081,7 @@
               "attack": {
                 "type": "MASSIVE",
                 "element": "WAVE",
-                "damageFactor": 5,
+                "damageFactor": 1,
                 "fly": "MASSIVE+",
                 "reverse": false,
                 "stunSteps": [
@@ -2151,7 +2151,7 @@
               "attack": {
                 "type": "HEAVY",
                 "element": "NEUTRAL",
-                "damageFactor": 4.5,
+                "damageFactor": 1,
                 "reverse": false,
                 "stunSteps": [],
                 "hints": [
