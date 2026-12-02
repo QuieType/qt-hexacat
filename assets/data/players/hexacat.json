@@ -1862,22 +1862,11 @@
           "type": "PUSH_PULL_FORCE"
         },
         {
-          "withElse": false,
-          "type": "COMBAT_IF",
-          "conditions": [
-            {
-              "type": "QT_TEST"
-            }
-          ],
-          "thenStep": [
-            {
-              "time": 1,
-              "type": "WAIT"
-            }
-          ]
+          "time": 1,
+          "type": "WAIT"
         },
         {
-          "0": [
+          "heat": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -1942,7 +1931,7 @@
               }
             }
           ],
-          "1": [
+          "cold": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -2000,7 +1989,7 @@
               }
             }
           ],
-          "2": [
+          "shock": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -2063,7 +2052,7 @@
               }
             }
           ],
-          "3": [
+          "wave": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -2133,7 +2122,7 @@
               }
             }
           ],
-          "4": [
+          "neutral": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -2191,14 +2180,7 @@
               }
             }
           ],
-          "type": "SELECT_FIRST",
-          "options": [
-            "player.element == 1",
-            "player.element == 2",
-            "player.element == 3",
-            "player.element == 4",
-            "true"
-          ]
+          "type": "QT_BY_WEAKEST_ELEMENT"
         },
         {
           "time": 0.3,

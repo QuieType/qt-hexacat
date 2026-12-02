@@ -29,10 +29,21 @@ sc.COMBAT_CONDITION.QT_TEST = ig.Class.extend({
     }),
     init(a) {},
     check(entity) {
+
+    },
+})
+//The frame for this action step was borrowed from el-tweaks's EL_ELEMENT_IF. thank you!
+ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
+    branches: {},
+    init() { },
+    getBranchNames() {
+        return ["neutral", "heat", "cold", "shock", "wave"];
+    },
+    getNext(entity) {
+        let elementNames = ["HEAT","COLD","SHOCK","WAVE"]
         //this is a little (very) kludgy but worth it
         //I hate dealing with array indices
         //and the numbers are inconsistent with other places
-        let elementNames = ["HEAT","COLD","SHOCK","WAVE"]
         let elemFactors = {
             HEAT: entity.getTarget().params.baseParams.elemFactor[0],
             COLD: entity.getTarget().params.baseParams.elemFactor[1],
@@ -51,37 +62,17 @@ sc.COMBAT_CONDITION.QT_TEST = ig.Class.extend({
                 weakestElems.push(element)
             }
         });
-        console.log(entity.getTarget().enemyName + ':')
-        console.log(weakestElems)
-        return true
-    },
-})
-ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
-    branches: {},
-    init() { },
-    getBranchNames() {
-        return ["neutral", "heat", "cold", "shock", "wave"];
-    },
-    getNext(entity) {
-        elemFactor = entity.getTarget().params.baseParams.elemFactor
-        weakestElem = [elemFactor[0]]
-        //assuming I did this right, and knowing myself, I probably didn't, the array should contain all the weakest elements. so kulero dark knights would have all elements in the array, while goats would have heat and shock, and shocats would have only wave.
-        for (let i=1; i < elemFactor.length; i++) {
-            if (elemFactor[i] == weakestElem[0]) 
-                weakestElem.push([elemFactor[i]])
-            else if (elemFactor[i] > weakestElem[0])
-                weakestElem = [elemFactor[i]]
-        }
-        switch (sc.combat.getElementMode(entity)) {
-            case sc.ELEMENT.NEUTRAL:
+        let chosenElement = weakestElems[Math.floor(Math.random() * weakestElems.length)]; //ty stackoverflow!
+        switch (chosenElement) {
+            case "NEUTRAL":
                 return this.branches.neutral;
-            case sc.ELEMENT.HEAT:
+            case "HEAT":
                 return this.branches.heat;
-            case sc.ELEMENT.COLD:
+            case "COLD":
                 return this.branches.cold;
-            case sc.ELEMENT.SHOCK:
+            case "SHOCK":
                 return this.branches.shock;
-            case sc.ELEMENT.WAVE:
+            case "WAVE":
                 return this.branches.wave;
         }
     }
