@@ -1850,18 +1850,6 @@
           }
         },
         {
-          "strength": "RUN_ESCAPE",
-          "pull": true,
-          "radius": 100,
-          "fadeRadius": 48,
-          "minRadius": 24,
-          "faceDist": 0,
-          "zHeight": 32,
-          "duration": 1,
-          "align": "BOTTOM",
-          "type": "PUSH_PULL_FORCE"
-        },
-        {
           "time": 1,
           "type": "WAIT"
         },
