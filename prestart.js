@@ -29,16 +29,30 @@ sc.COMBAT_CONDITION.QT_TEST = ig.Class.extend({
     }),
     init(a) {},
     check(entity) {
-        let elemFactor = entity.getTarget().params.baseParams.elemFactor
-        let weakestElem = [elemFactor[0]]
-        //assuming I did this right, and knowing myself, I probably didn't, the array should contain all the weakest elements. so kulero dark knights would have all elements in the array, while goats would have heat and shock, and shocats would have only wave.
-        for (let i=1; i < elemFactor.length; i++) {
-            if (elemFactor[i] == weakestElem[0]) 
-                weakestElem.push([elemFactor[i]])
-            else if (elemFactor[i] > weakestElem[0])
-                weakestElem = [elemFactor[i]]
+        //this is a little (very) kludgy but worth it
+        //I hate dealing with array indices
+        //and the numbers are inconsistent with other places
+        let elementNames = ["HEAT","COLD","SHOCK","WAVE"]
+        let elemFactors = {
+            HEAT: entity.getTarget().params.baseParams.elemFactor[0],
+            COLD: entity.getTarget().params.baseParams.elemFactor[1],
+            SHOCK: entity.getTarget().params.baseParams.elemFactor[2],
+            WAVE: entity.getTarget().params.baseParams.elemFactor[3],
         }
-        console.log(weakestElem)
+        let weakestElems = {}
+        let weakestElemValue = 0
+        //also here. this should be done with indices but I. am. done.
+        elementNames.forEach(element => {
+            if (elemFactors[element] > weakestElemValue) {
+                weakestElemValue = elemFactors[element]
+                weakestElems = [element]
+            }
+            else if (elemFactors[element] == weakestElemValue) {
+                weakestElems.push(element)
+            }
+        });
+        console.log(entity.getTarget().enemyName + ':')
+        console.log(weakestElems)
         return true
     },
 })
