@@ -63403,7 +63403,7 @@
           "en_US": "Magic Missile"
         },
         "description": {
-          "en_US": "Hit an enemy to inflict them with a delayed explosion that changes depending on what element you switch to."
+          "en_US": "Hit an enemy to inflict them with one of a few possible delayed elemental effects, cleverly choosing the one they're weak to. Switch elements before the explosion to force a specific type."
         },
         "dmgType": "RANGED",
         "stunType": "",

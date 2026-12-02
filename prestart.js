@@ -43,7 +43,6 @@ ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
         let elementNames = ["NEUTRAL","HEAT","COLD","SHOCK","WAVE"]
         //this is a little (very) kludgy but worth it
         //I hate dealing with array indices
-        //and the numbers are inconsistent with other places
         let elemFactors = {
             NEUTRAL: 1,
             HEAT: entity.getTarget().params.baseParams.elemFactor[0],
