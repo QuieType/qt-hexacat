@@ -63,16 +63,19 @@ ig.ACTION_STEP.QT_BY_WEAKEST_ELEMENT = ig.ActionStepBase.extend({
             }
         });
         let chosenElement = weakestElems[Math.floor(Math.random() * weakestElems.length)]; //ty stackoverflow!
+        if (sc.combat.getElementMode(entity.getCombatantRoot()) !== sc.ELEMENT.NEUTRAL) {
+            chosenElement = elementNames[sc.combat.getElementMode(entity.getCombatantRoot()) - 1]
+        }
         switch (chosenElement) {
-            case "NEUTRAL":
+            case "NEUTRAL" || sc.ELEMENT.NEUTRAL:
                 return this.branches.neutral;
-            case "HEAT":
+            case "HEAT" || sc.ELEMENT.HEAT:
                 return this.branches.heat;
-            case "COLD":
+            case "COLD" || sc.ELEMENT.COLD:
                 return this.branches.cold;
-            case "SHOCK":
+            case "SHOCK" || sc.ELEMENT.SHOCK:
                 return this.branches.shock;
-            case "WAVE":
+            case "WAVE" || sc.ELEMENT.WAVE:
                 return this.branches.wave;
         }
     }
