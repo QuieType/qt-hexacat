@@ -52,7 +52,7 @@
           "type": "WAIT"
         },
         {
-          "0": [
+          "heat": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -93,7 +93,7 @@
               "attack": {
                 "type": "MASSIVE",
                 "element": "HEAT",
-                "damageFactor": 5,
+                "damageFactor": 1,
                 "fly": "MASSIVE+",
                 "reverse": false,
                 "stunSteps": [
@@ -117,7 +117,7 @@
               }
             }
           ],
-          "1": [
+          "cold": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -158,7 +158,7 @@
               "attack": {
                 "type": "HEAVY",
                 "element": "COLD",
-                "damageFactor": 4,
+                "damageFactor": 1,
                 "fly": "LIGHT",
                 "reverse": false,
                 "status": 0.75,
@@ -175,7 +175,7 @@
               }
             }
           ],
-          "2": [
+          "shock": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -222,7 +222,7 @@
               "attack": {
                 "type": "HEAVY",
                 "element": "SHOCK",
-                "damageFactor": 5,
+                "damageFactor": 1,
                 "reverse": false,
                 "status": 0.75,
                 "hints": [
@@ -238,7 +238,7 @@
               }
             }
           ],
-          "3": [
+          "wave": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -279,7 +279,7 @@
               "attack": {
                 "type": "MASSIVE",
                 "element": "WAVE",
-                "damageFactor": 5,
+                "damageFactor": 1,
                 "fly": "MASSIVE+",
                 "reverse": false,
                 "stunSteps": [
@@ -308,7 +308,7 @@
               }
             }
           ],
-          "4": [
+          "neutral": [
             {
               "duration": 0,
               "align": "BOTTOM",
@@ -349,7 +349,7 @@
               "attack": {
                 "type": "HEAVY",
                 "element": "NEUTRAL",
-                "damageFactor": 4.5,
+                "damageFactor": 1,
                 "reverse": false,
                 "stunSteps": [],
                 "hints": [
@@ -366,14 +366,7 @@
               }
             }
           ],
-          "type": "SELECT_FIRST",
-          "options": [
-            "player.element == 1",
-            "player.element == 2",
-            "player.element == 3",
-            "player.element == 4",
-            "true"
-          ]
+          "type": "QT_BY_WEAKEST_ELEMENT"
         },
         {
           "time": 0.3,
@@ -398,10 +391,10 @@
     "NEUTRAL": {
       "QT_CUSTOM1_THROW_SPECIAL1_A": {
         "name": {
-          "en_US": "Adaptive Magic Missile"
+          "en_US": "MAGIC MISSILE"
         },
         "description": {
-          "en_US": "Hit an enemy to inflict them with a delayed explosion that changes depending on what element you switch to."
+          "en_US": "Hit an enemy to inflict them with one of a few possible delayed elemental effects, cleverly choosing the one they're weak to. Switch elements before the explosion to force a specific type."
         },
         "dmgType": "RANGED",
         "stunType": "",

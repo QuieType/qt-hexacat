@@ -63400,7 +63400,7 @@
     "NEUTRAL": {
       "THROW_SPECIAL1_A": {
         "name": {
-          "en_US": "Magic Missile"
+          "en_US": "MAGIC MISSILE"
         },
         "description": {
           "en_US": "Hit an enemy to inflict them with one of a few possible delayed elemental effects, cleverly choosing the one they're weak to. Switch elements before the explosion to force a specific type."
